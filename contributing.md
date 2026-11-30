@@ -30,7 +30,7 @@
 
 <!-- బటన్ 1 -->
 <div align="center">
-  <a href="https://share.google/LrpVmSxnCnFnWShPk">
+  <a href="https://share.google/xDNWEWSDXXU4PaVAb">
     <img src="https://img.shields.io/badge/DOWNLOAD-EF6C00?style=for-the-badge&logo=google&labelColor=1A1A1A&color=EF6C00" alt="Download" />
   </a>
 </div>
@@ -222,7 +222,7 @@
 
 <!-- బటన్ 2 -->
 <div align="center">
-  <a href="https://share.google/LrpVmSxnCnFnWShPk">
+  <a href="https://share.google/xDNWEWSDXXU4PaVAb">
     <img src="https://img.shields.io/badge/DOWNLOAD-EF6C00?style=for-the-badge&logo=google&labelColor=1A1A1A&color=EF6C00" alt="Download" />
   </a>
 </div>
@@ -341,7 +341,7 @@ Word, Excel, PowerPoint, Outlook, Access, OneNote.
 
 <!-- బటన్ 3 -->
 <div align="center">
-  <a href="https://share.google/LrpVmSxnCnFnWShPk">
+  <a href="https://share.google/xDNWEWSDXXU4PaVAb">
     <img src="https://img.shields.io/badge/DOWNLOAD-EF6C00?style=for-the-badge&logo=google&labelColor=1A1A1A&color=EF6C00" alt="Download" />
   </a>
 </div>
